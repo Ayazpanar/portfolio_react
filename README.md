@@ -1,31 +1,27 @@
-# React + Vite Portfolio Website  
+# Ayaz Panar — Portfolio
 
-A responsive portfolio website with a **light and dark theme toggle** to showcase my skills, projects, and achievements.  
+A responsive portfolio for showcasing Ayaz's frontend development work, professional experience, skills, education, and contact links.
 
-## Features  
-- Light/Dark Theme Toggle for a personalized experience.  
-- Fully responsive design for all devices.  
-- Sections for skills, projects, and contact information.  
+## Built with
 
-## Technologies  
-- ReactJS, HTML, CSS, JavaScript  
-- Deployed on Netlify 
+- React 18
+- Vite
+- CSS with responsive layouts and reduced-motion support
+- Lucide icons
 
-## Installation  
-1. Clone the repo:  
-   ```bash  
-   git clone https://github.com/Ayazpanar/portfolio_react.git
+## Run locally
 
-2. Install dependencies:
-   ```bash
-   npm install
+```bash
+npm install
+npm run dev
+```
 
-3. Run the project:
-   ```bash
-   npm run dev
+## Available scripts
 
-Live Demo
+```bash
+npm run build
+npm run lint
+npm run preview
+```
 
-Visit: ayazpanar-portfolio.netlify.app
-
-
+The résumé and project images are kept in `src/assets` and bundled with the site.
